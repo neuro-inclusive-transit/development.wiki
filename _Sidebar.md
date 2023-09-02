@@ -4,6 +4,8 @@
 
 - Architektur
 
+- Technologien
+
 - Evaluation
 
 - GUI / NUI Konzept
