@@ -2,10 +2,10 @@
 
 - [Allgemeine Projektinformationen](https://github.com/neuro-inclusive-transit/development/wiki/Home)
 
-- Architektur
+- [Architektur](https://github.com/neuro-inclusive-transit/development/wiki/Architektur)
 
-- Technologien
+- [Technologien](https://github.com/neuro-inclusive-transit/development/wiki/Technologien)
 
-- Evaluation
+- [Evaluation](https://github.com/neuro-inclusive-transit/development/wiki/Evaluation)
 
-- GUI / NUI Konzept
+- [GUI / NUI Konzept](https://github.com/neuro-inclusive-transit/development/wiki/GUI---NUI-Konzept)
